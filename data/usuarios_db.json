@@ -1,0 +1,60 @@
+{
+  "b6d6a0be-735f-4cfe-baf3-affd8edc947a": {
+    "id": "b6d6a0be-735f-4cfe-baf3-affd8edc947a",
+    "nome": "a",
+    "email": "a",
+    "senha": "a",
+    "nivel": 1,
+    "pontuacao_total": 0,
+    "categorias": {
+      "Água": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      },
+      "Energia": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      },
+      "Mobilidade": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      },
+      "Alimentação": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      },
+      "Resíduos": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      },
+      "Bem-estar": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      },
+      "Consumo Consciente": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      },
+      "Educação Ambiental": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      },
+      "Tecnologia Verde": {
+        "pontos": 0,
+        "meta": 100,
+        "nivel": 1
+      }
+    },
+    "historico": [],
+    "termos_aprendidos": {},
+    "data_criacao": "2025-11-05T22:28:52.080994"
+  }
+}
